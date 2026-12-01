@@ -1,0 +1,29 @@
+# Environment & secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+*.db
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.env*
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
